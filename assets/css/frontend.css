@@ -1,0 +1,26 @@
+/* Basic horizontal row, inherits Elementor styles */
+.hwb-wrap { width: 100%; }
+.hwb-form .hwb-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: center;
+}
+.hwb-form .hwb-field input,
+.hwb-form .hwb-field select {
+  min-width: 180px;
+  padding: 10px 12px;
+}
+.hwb-form .hwb-submit .hwb-submit-btn {
+  display: inline-flex;
+  text-decoration: none;
+}
+/* Optional: make selects look consistent inside Elementor columns */
+.hwb-form .elementor-field {
+  border: 1px solid rgba(0,0,0,.2);
+}
+@media (max-width: 768px) {
+  .hwb-form .hwb-field { flex: 1 1 100%; }
+  .hwb-form .hwb-field input,
+  .hwb-form .hwb-field select { width: 100%; }
+}
